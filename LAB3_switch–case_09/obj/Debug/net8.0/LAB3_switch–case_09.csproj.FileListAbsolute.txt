@@ -1,0 +1,14 @@
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\bin\Debug\net8.0\LAB3_switch–case_09.exe
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\bin\Debug\net8.0\LAB3_switch–case_09.deps.json
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\bin\Debug\net8.0\LAB3_switch–case_09.runtimeconfig.json
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\bin\Debug\net8.0\LAB3_switch–case_09.dll
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\bin\Debug\net8.0\LAB3_switch–case_09.pdb
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\LAB3_switch–case_09.GeneratedMSBuildEditorConfig.editorconfig
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\LAB3_switch–case_09.AssemblyInfoInputs.cache
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\LAB3_switch–case_09.AssemblyInfo.cs
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\LAB3_switch–case_09.csproj.CoreCompileInputs.cache
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\LAB3_switch–case_09.dll
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\refint\LAB3_switch–case_09.dll
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\LAB3_switch–case_09.pdb
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\LAB3_switch–case_09.genruntimeconfig.cache
+C:\E\LAB3_switch–case_09\LAB3_switch–case_09\obj\Debug\net8.0\ref\LAB3_switch–case_09.dll
